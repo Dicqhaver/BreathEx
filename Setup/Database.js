@@ -1,5 +1,5 @@
 const mongoose = require("mongoose");
-
+//db connection completed
 const DBconnections = async () => {
   try {
     mongoose
